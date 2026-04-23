@@ -1,5 +1,10 @@
 ## Hi there 👋
 
+I'm James, a mexican math major! 
+🔭 I’m currently working on Physics Informed Neural Networks (PINNs)! 
+I enjoy interdisciplinary nature of AI and Statistics:))
+🌱 I’m currently learning, so please reach out to me if you see something off:))
+
 <!--
 **dovstojamesky/dovstojamesky** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
